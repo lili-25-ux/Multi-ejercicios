@@ -1,0 +1,20 @@
+# Node / Expo / React Native
+node_modules/
+react_native_app/node_modules/
+.expo/
+react_native_app/.expo/
+npm-debug.log*
+yarn-debug.log*
+
+# Android / Gradle
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+screenshots/

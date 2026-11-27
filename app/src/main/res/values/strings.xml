@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Multi-Ejercicios</string>
+    <string name="welcome_subtitle">Selecciona una de las 8 mini-aplicaciones:</string>
+
+    <string name="title_ex1">1. Área y Perímetro</string>
+    <string name="desc_ex1">Calcula el área y perímetro de círculo, rectángulo o triángulo.</string>
+
+    <string name="title_ex2">2. Conversor de Temperatura</string>
+    <string name="desc_ex2">Convierte temperaturas entre Celsius, Fahrenheit y Kelvin.</string>
+
+    <string name="title_ex3">3. Tabla de Multiplicar</string>
+    <string name="desc_ex3">Genera la tabla de multiplicar del 1 al 10 para cualquier número.</string>
+
+    <string name="title_ex4">4. Calculadora de IMC</string>
+    <string name="desc_ex4">Calcula tu Índice de Masa Corporal y conoce tu categoría de salud.</string>
+
+    <string name="title_ex5">5. Números Primos</string>
+    <string name="desc_ex5">Lista todos los números primos existentes hasta un número límite.</string>
+
+    <string name="title_ex6">6. Adivina el Número</string>
+    <string name="desc_ex6">Juego interactivo para adivinar un número aleatorio entre 1 y 100.</string>
+
+    <string name="title_ex7">7. Interés Compuesto</string>
+    <string name="desc_ex7">Calcula el crecimiento financiero período a período con tasa e interés.</string>
+
+    <string name="title_ex8">8. Conversor de Monedas</string>
+    <string name="desc_ex8">Convierte valores entre 5 divisas mundiales con tasas actualizadas.</string>
+</resources>
